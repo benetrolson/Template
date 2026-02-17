@@ -1,0 +1,7 @@
+- This folder is not always required, but generally present
+- Might have a list of current known issues
+- List of wanted features
+- Include instructions to submit a pull request
+- Project information (funding, sponsers, company info, etc)
+- Release notes
+- Github repository info (includes passwords/private info not for github)
